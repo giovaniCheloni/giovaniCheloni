@@ -2,7 +2,7 @@
 
 **`Analista e Desenvolvedor de Sistemas`**
 
-Me chamo Giovani de Queiroz Cheloni, tenho 41 anos e sou natural do Belo Horizonte-MG. Concluí o ensino médio na Escola Estadual do Bairro São Caetano. Atualmente, estou cursando Pós Graduação em Ciências de Dados e Big Data na PUC-Minas e sou formado em Análise e Desenvolvimento de Sistemas também na PUC-Minas. Sou apaixonado por tecnologia e busco oportunidades na área para trabalhar e continuar aprendendo e desenvolvendo na área da tecnologia.
+Me chamo Giovani de Queiroz Cheloni, tenho 42 anos e sou natural do Belo Horizonte-MG. Concluí o ensino médio na Escola Estadual do Bairro São Caetano. Atualmente, estou cursando Pós Graduação em Ciências de Dados e Big Data na PUC-Minas e sou formado em Análise e Desenvolvimento de Sistemas também na PUC-Minas. Sou apaixonado por tecnologia e busco oportunidades na área para trabalhar e continuar aprendendo e desenvolvendo na área da tecnologia.
 
 ### 🤖 Linguagens e Tecnologias
 
